@@ -7,7 +7,7 @@
 - [corrida-digitacao](https://github.com/Raffsvz/corrida-digitacao) - Corrida de digitacao multiplayer no navegador (Node.js + WebSocket + Canvas)
 - [MeuFluxo](https://github.com/Raffsvz/MeuFluxo) - MeFlux: controle de gastos e carteira de investimentos
 - [ANOM](https://github.com/Raffsvz/ANOM) - Workspace pessoal modular para Android (Capacitor)
-- [Dev.-Solucoes-remotas](https://github.com/Raffsvz/Dev.-Solucoes-remotas) - Artigo sobre VS Code e GitHub
+- [dev-solucoes-remotas](https://github.com/Raffsvz/dev-solucoes-remotas) - Artigo sobre VS Code e GitHub
 
 ## Tecnologias
 
